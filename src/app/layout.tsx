@@ -11,8 +11,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sistema de Horas Complementares",
-  description: "Gestão de horas complementares do IFCE",
+  title: "Chronos | Horas Complementares",
+  description: "Sistema de gestão de horas complementares do IFCE",
 };
 
 export default function RootLayout({
