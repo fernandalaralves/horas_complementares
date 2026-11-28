@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Cores base do sistema (Sistema Pai) */
+  --color-background: #f4f7f6;
+  --color-foreground: #1e293b;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Cores do tema Horas Complementares */
+  --color-primary: #007a6e;
+  --color-primary-dark: #006058;
+  --color-primary-light: #e6f2f1;
+  --color-primary-hover: #005f56;
+
+  /* Cores de apoio */
+  --color-gray-text: #64748b;
+  --color-border: #e2e8f0;
+  --color-white: #ffffff;
+  --color-danger: #ef4444;
+
+  --font-sans: var(--font-geist-sans), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
 }
