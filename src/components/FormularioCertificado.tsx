@@ -178,7 +178,7 @@ export function FormularioCertificado() {
       </div>
 
       {/* Botão de Envio */}
-      <div className="pt-6 border-t border-gray-100 flex justify-end">
+      <div className="pt-6 border-t border-gray-100 flex justify-center">
         <Button
           type="submit"
           className="w-full md:w-auto px-10 py-3 shadow-md shadow-primary/20 hover:shadow-lg hover:-translate-y-0.5 transition-all"
