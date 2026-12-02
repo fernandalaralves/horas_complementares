@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chronos- Sistema de Gerenciamento de Horas Complementares
 
-## Getting Started
+Plataforma web para registro, validação e acompanhamento de horas complementares dos estudantes de ADS. O sistema permite o envio de certificados em PDF, a análise pela coordenação e o cálculo automático do progresso do aluno.
 
-First, run the development server:
+## Funcionalidades
+
+- **Envio de Certificados:** Upload de PDF com dados da atividade (carga horária, datas, etc.).
+- **Aprovação da Coordenação:** Análise manual de cada certificado (Pendente, Aprovado ou Reprovado).
+- **Dashboard do Aluno:** Acompanhamento visual do progresso (horas aprovadas, pendentes e reprovadas).
+- **Cálculo Automático:** Limite de 20h por semestre, totalizando 100h ao final do curso.
+
+## Tecnologias
+
+- **Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS
+- **Banco de Dados:** Prisma (em configuração)
+- **Qualidade:** ESLint, Prettier, Husky, Lint-staged
+
+## Como Executar
 
 ```bash
+# Clone o repositório
+git clone https://github.com/fernandalaralves/horas_complementares.git
+cd horas_complementares
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
