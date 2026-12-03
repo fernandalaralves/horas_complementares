@@ -3,5 +3,5 @@ export default function AuthLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <div className="min-h-screen w-full flex bg-slate-50">{children}</div>;
+  return <div className="flex-grow flex flex-col">{children}</div>;
 }

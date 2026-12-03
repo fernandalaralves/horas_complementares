@@ -14,12 +14,9 @@ export default function LoginPage() {
     e.preventDefault();
     setError("");
 
-    // Lógica de Login Mockado
     if (email === "estudante@escola.com") {
-      localStorage.setItem("chronos_role", "student");
-      router.push("/");
+      router.push("/aluno");
     } else if (email === "coordenador@escola.com") {
-      localStorage.setItem("chronos_role", "coordinator");
       router.push("/coordenador");
     } else {
       setError(
@@ -33,11 +30,8 @@ export default function LoginPage() {
 
   return (
     <div className="flex w-full min-h-screen">
-      {/* Lado Esquerdo - Branding */}
       <div className="hidden lg:flex w-1/2 bg-primary relative overflow-hidden flex-col items-center justify-center text-white p-12">
-        {/* Efeito de fundo */}
         <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay" />
-
         <div className="relative z-10 flex flex-col items-center text-center">
           <div className="w-24 h-24 bg-white/10 rounded-3xl backdrop-blur-sm flex items-center justify-center mb-8 border border-white/20 shadow-2xl">
             <svg
@@ -62,7 +56,6 @@ export default function LoginPage() {
         </div>
       </div>
 
-      {/* Lado Direito - Formulário */}
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8">
         <div className="w-full max-w-md space-y-8">
           <div className="text-center lg:text-left">
@@ -88,7 +81,6 @@ export default function LoginPage() {
                 required
               />
             </div>
-
             <div>
               <label className="block text-sm font-semibold text-slate-700 mb-1.5">
                 Senha
@@ -102,13 +94,11 @@ export default function LoginPage() {
                 required
               />
             </div>
-
             {error && (
               <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm border border-red-100">
                 {error}
               </div>
             )}
-
             <Button
               type="submit"
               className="w-full py-3 text-base shadow-md shadow-primary/20"
