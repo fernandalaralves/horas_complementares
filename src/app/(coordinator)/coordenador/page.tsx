@@ -35,14 +35,15 @@ const pendingCertificatesMock = [
 export default function CoordenadorPage() {
   const [certificados, setCertificados] = useState(pendingCertificatesMock);
 
-  const handleAprovar = (id: number) => {
+  // Alteração: Adicionado o parâmetro 'nomeAluno' para deixar o alerta mais amigável
+  const handleAprovar = (id: number, nomeAluno: string) => {
     setCertificados((prev) => prev.filter((c) => c.id !== id));
-    alert(`Certificado ${id} Aprovado com sucesso!`);
+    alert(`Certificado de ${nomeAluno} Aprovado com sucesso!`);
   };
 
-  const handleRejeitar = (id: number) => {
+  const handleRejeitar = (id: number, nomeAluno: string) => {
     setCertificados((prev) => prev.filter((c) => c.id !== id));
-    alert(`Certificado ${id} Rejeitado.`);
+    alert(`Certificado de ${nomeAluno} Rejeitado.`);
   };
 
   return (
@@ -183,8 +184,9 @@ export default function CoordenadorPage() {
                       </span>
                     </td>
                     <td className="p-4 flex justify-end gap-2">
+                      {/* Passando o nome do aluno para a função */}
                       <button
-                        onClick={() => handleAprovar(cert.id)}
+                        onClick={() => handleAprovar(cert.id, cert.aluno)}
                         className="p-2 text-green-600 hover:bg-green-50 rounded-lg transition-colors"
                         title="Aprovar"
                       >
@@ -202,8 +204,9 @@ export default function CoordenadorPage() {
                           <polyline points="20 6 9 17 4 12" />
                         </svg>
                       </button>
+                      {/* Passando o nome do aluno para a função */}
                       <button
-                        onClick={() => handleRejeitar(cert.id)}
+                        onClick={() => handleRejeitar(cert.id, cert.aluno)}
                         className="p-2 text-red-600 hover:bg-red-50 rounded-lg transition-colors"
                         title="Rejeitar"
                       >
