@@ -10,8 +10,10 @@
     "prepare": "husky"
   },
   "dependencies": {
+    "@prisma/client": "^6.19.3",
     "@sentry/nextjs": "^11.20.0",
     "next": "16.4.3",
+    "prisma": "^6.19.3",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
