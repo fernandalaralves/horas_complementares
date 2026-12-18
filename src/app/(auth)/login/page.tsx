@@ -16,12 +16,8 @@ export default function LoginPage() {
 
     if (email === "estudante@escola.com") {
       router.push("/aluno");
-    } else if (email === "coordenador@escola.com") {
-      router.push("/coordenador");
     } else {
-      setError(
-        "E-mail ou senha inválidos. Tente estudante@escola.com ou coordenador@escola.com",
-      );
+      setError("E-mail ou senha inválidos. Tente estudante@escola.com");
     }
   };
 
@@ -114,8 +110,6 @@ export default function LoginPage() {
               <strong>Ambiente de Teste:</strong>
               <br />
               Estudante: estudante@escola.com
-              <br />
-              Coordenador: coordenador@escola.com
             </p>
           </div>
         </div>
